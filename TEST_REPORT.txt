@@ -1,0 +1,22 @@
+Test run: 2026-11-30T18:00Z
+Python 3.13.18 | CoolProp 8.1.0 | torch 2.15.0+cu132 | numpy 2.5.3 | scipy 1.18.1 | matplotlib 3.11.2
+Command: pip install -r requirements.txt && python -m pytest -v tests
+tests/test_darcy_viscosity.py::test_variable_viscosity_darcy_term_fem_matches_reference PASSED [  7%]
+tests/test_darcy_viscosity.py::test_option_is_inactive_without_viscosity_variation PASSED [ 14%]
+tests/test_darcy_viscosity.py::test_option_changes_the_solution_when_alpha_is_nonzero PASSED [ 21%]
+tests/test_exact.py::test_reference_matches_closed_form PASSED           [ 28%]
+tests/test_exact.py::test_velocity_without_coupling_ignores_energy_equation PASSED [ 35%]
+tests/test_exact.py::test_fem_third_order_on_closed_form PASSED          [ 42%]
+tests/test_exact.py::test_manufactured_solution_reference_and_fem PASSED [ 50%]
+tests/test_physical.py::test_conductivity_bounds PASSED                  [ 57%]
+tests/test_physical.py::test_liu_worked_example PASSED                   [ 64%]
+tests/test_physical.py::test_sizing_rule_matches_solver PASSED           [ 71%]
+tests/test_physical.py::test_through_flow_dp_signed PASSED               [ 78%]
+tests/test_solvers.py::test_boundary_conditions PASSED                   [ 85%]
+tests/test_solvers.py::test_fem_matches_reference PASSED                 [ 92%]
+tests/test_solvers.py::test_pure_conduction_limit PASSED                 [100%]
+============================= 14 passed in 12.70s ==============================
+Command: cd src && python compare_results.py
+OK   stiffness.json
+OK   uq_surrogate.json
+OK   validation.json

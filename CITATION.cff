@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Code, data and results for: Through-flow heat removal in thermo-viscous packed-bed channels: bed conductivity, pumping requirements and numerical reliability"
+version: v1.0.0
+date-released: 2026-12-02
+doi: 10.5281/zenodo.24758215
+license: MIT
+repository-code: "https://github.com/msvdsudarsan/thermoviscous-packed-bed-through-flow"
+authors:
+  - family-names: Madhyannapu
+    given-names: Sri Venkata Durga Sudarsan
+    orcid: "https://orcid.org/0009-0001-2126-6428"
+    affiliation: "Dr. RVR NRI Institute of Technology (Deemed to be University), Andhra Pradesh, India"
+  - family-names: Subbarao
+    given-names: Kankipati
+    orcid: "https://orcid.org/0009-0000-3953-2950"
+    affiliation: "Dr. RVR NRI Institute of Technology (Deemed to be University), Andhra Pradesh, India"
+  - family-names: Arunagiri
+    given-names: G.
+    orcid: "https://orcid.org/0009-0002-3657-8819"
+    affiliation: "Sri Indu Institute of Engineering and Technology, Hyderabad, Telangana, India"
+  - family-names: Devaganugula
+    given-names: N. V. R. Krishna
+    orcid: "https://orcid.org/0009-0000-2968-327X"
+    affiliation: "Sri Vasavi Engineering College, Tadepalligudem, Andhra Pradesh, India"
+  - family-names: Pushpalatha
+    given-names: Munjam
+    orcid: "https://orcid.org/0009-0008-3446-6497"
+    affiliation: "Malla Reddy Engineering College and Management Sciences (Autonomous), Medchal, Telangana, India"
+  - family-names: Gouthami
+    given-names: Kaleri
+    orcid: "https://orcid.org/0009-0008-6110-5873"
+    affiliation: "Malla Reddy Engineering College and Management Sciences (Autonomous), Medchal, Telangana, India"

@@ -2,6 +2,12 @@
 
 Code, tests and results accompanying the manuscript *"Through-flow heat removal in thermo-viscous packed-bed channels: bed conductivity, pumping requirements and numerical reliability"* (prepared for submission to the International Journal of Thermal Sciences).
 
+## Authors
+
+Sri Venkata Durga Sudarsan Madhyannapu (corresponding author, msvdsudarsan@nriit.edu.in), Kankipati Subbarao, G. Arunagiri, N. V. R. Krishna Devaganugula, Munjam Pushpalatha and Kaleri Gouthami.
+
+Archive: https://doi.org/10.5281/zenodo.24758215
+
 ## Figure numbers in the manuscript
 
 The scripts keep their own figure file names. They correspond to the manuscript as follows.

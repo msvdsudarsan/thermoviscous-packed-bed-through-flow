@@ -6,7 +6,9 @@ Code, tests and results accompanying the manuscript *"Through-flow heat removal 
 
 Sri Venkata Durga Sudarsan Madhyannapu (corresponding author, msvdsudarsan@nriit.edu.in), Kankipati Subbarao, G. Arunagiri, N. V. R. Krishna Devaganugula, Munjam Pushpalatha and Kaleri Gouthami.
 
-Archive: https://doi.org/10.5281/zenodo.24758215
+Repository: https://github.com/msvdsudarsan/thermoviscous-packed-bed-through-flow
+
+Archive (Zenodo DOI): https://doi.org/10.5281/zenodo.24758215
 
 ## Figure numbers in the manuscript
 
